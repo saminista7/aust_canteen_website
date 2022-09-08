@@ -75,7 +75,7 @@ if (isset($_GET['food_id'])) {
                         <p class="text-black text-xl font-semibold"><?php echo $price; ?> tk/ piece</p>
                         <input type="hidden" name="price" value="<?php echo $price; ?>">
                         <div class="order-label">Quantity</div>
-                        <input type="number" name="qty" class="input-responsive" value="1" required>
+                        <input type="number" oninput="javascript: if (this.value.length > this.maxLength) this.value = this.value.slice(0, this.maxLength);" name="qty" class="input-responsive " maxlength="1" value="1" required>
 
                     </div>
 
